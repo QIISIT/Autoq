@@ -3,70 +3,85 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/logo-light.png">
-  <img alt="AutoQ" src="docs/images/logo-light.png" width="400">
+  <img alt="AutoQ" src="docs/images/logo-light.png" width="248">
 </picture>
 
-<br><br>
+<h1>Автокликер для Windows, Linux и macOS</h1>
 
-[![downloads](https://img.shields.io/github/downloads/QIISIT/Autoq/total?label=downloads&color=2ea043)](https://github.com/QIISIT/Autoq/releases)
-[![release](https://img.shields.io/github/v/release/QIISIT/Autoq?label=release&color=e8453c)](https://github.com/QIISIT/Autoq/releases/latest)
-[![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0a7bbb)](#скачать)
-[![license](https://img.shields.io/badge/license-PolyForm%20NC%201.0-8957e5)](LICENSE.md)
-[![issues](https://img.shields.io/github/issues/QIISIT/Autoq?color=d4a72c)](https://github.com/QIISIT/Autoq/issues)
+**AutoQ** повторяет клики мыши и нажатия клавиш в выбранном окне игры.<br>
+Для каждой игры можно сохранить свои макросы и назначить клавишу запуска.
+
+**[Скачать](https://github.com/QIISIT/Autoq/releases/latest)** · [Быстрый старт](#быстрый-старт) · [FAQ](#faq) · [English](README.en.md)
 
 </div>
 
-## Что такое AutoQ?
-
-AutoQ — **автокликер для игр**. Работает на Windows, Linux и macOS.
-В нём удобный интерфейс и разные режимы работы.
-
-![Главное окно AutoQ](docs/images/screenshot.png)
-<p align="center"><i>v1.17.1</i></p>
-
-[![made with C++](https://img.shields.io/badge/made%20with-C%2B%2B-e8453c?style=for-the-badge)](docs/DEVELOPMENT.md)
-[![built with Qt 6](https://img.shields.io/badge/built%20with-Qt%206-41cd52?style=for-the-badge)](https://www.qt.io)
-[![download](https://img.shields.io/github/v/release/QIISIT/Autoq?style=for-the-badge&label=download&color=3a7bd5)](https://github.com/QIISIT/Autoq/releases/latest)
-
-## Чем отличается от обычных автокликеров
-
-- **Знает, где игра.** Обычный автокликер жмёт везде, где стоит мышь. AutoQ привязан
-  к окну игры, у каждой игры свои настройки и своя клавиша старт/стоп, а несколько
-  игр могут работать одновременно.
-- **Не только клик.** Мышь и клавиатура вперемешку, удержание, паузы, группы с повтором ×N.
-  Режимы «По очереди», «Вместе», «Зажать» и «По шагам», где нажать и отпустить — отдельные шаги.
-- **Пресеты и профили.** Например, «Скип диалогов» для Genshin (ЛКМ → F).
-  Профили переключаются своей клавишей.
-- **Видно, что происходит.** Оверлей КПС поверх игры: клики в секунду, счётчик и график.
-- **Свой вид.** Три стиля, редактор карточек прямо в окне, свои цвета. Стиль можно
-  сохранить в файл и отдать другу.
+![AutoQ на русском языке. В режиме «По очереди» за щелчком левой кнопки мыши следует нажатие F](docs/images/screenshot.png)
 
 ## Скачать
 
-**[Последняя версия →](https://github.com/QIISIT/Autoq/releases/latest)**
+[![Последний релиз](https://img.shields.io/github/v/release/QIISIT/Autoq?label=release&color=e8453c)](https://github.com/QIISIT/Autoq/releases/latest)
+[![Загрузки](https://img.shields.io/github/downloads/QIISIT/Autoq/total?label=downloads&color=2ea043)](https://github.com/QIISIT/Autoq/releases)
+[![Лицензия](https://img.shields.io/badge/license-PolyForm%20NC%201.0-8957e5)](LICENSE.md)
 
-| Система | Что скачать |
-|---|---|
-| Windows 10/11 | `…-Windows-Setup.exe` — установщик, или `…-Windows-Portable.zip` — без установки |
-| macOS 12+ | `…-macOS.dmg` — одна сборка для Apple Silicon и Intel ([первый запуск](packaging/macos/README_MAC.txt)) |
-| Linux (X11 / XWayland) | собирается из исходников за пару минут, команда — в описании релиза |
+Открой раздел **Assets** в [последнем релизе](https://github.com/QIISIT/Autoq/releases/latest). В таблице указаны окончания имён файлов.
 
-Windows может предупредить о «неизвестном издателе»: «Подробнее» → «Выполнить в любом случае».
+| Система | Как установить |
+| --- | --- |
+| **Windows 10/11** | Запусти установщик `Windows-Setup.exe` или распакуй `Windows-Portable.zip` и открой `AutoQ.exe` без установки. |
+| **Linux** | Собери AutoQ из исходников по [инструкции для Linux](docs/DEVELOPMENT.md#linux). Поддерживаются X11 и игры через XWayland. |
+| **macOS 12+** | Открой `macOS.dmg` и перетащи AutoQ в «Программы». Сборка подходит для Apple Silicon и Intel. [Первый запуск](packaging/macos/README_MAC.txt). |
 
-## Для разработчиков
+## Быстрый старт
 
-Сборка, устройство кода и тесты — в [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+Попробуй повторить макрос со скриншота. В нём AutoQ по очереди нажимает левую кнопку мыши и клавишу <kbd>F</kbd>.
 
-## Лицензия
+1. Нажми **«Добавить игру»** и выбери Genshin Impact. Для игры вне списка есть пункт «Своя игра».
+2. Выбери пресет **«Скип диалогов (ЛКМ → F)»** или добавь оба действия в режиме «По очереди». В карточке «Скорость» задай интервал повтора, например 100 мс.
+3. В карточке **«Запуск»** выбери «Вкл / выкл» и назначь горячую клавишу, например <kbd>F6</kbd>.
+4. Включи **«Окно игры»**, нажми «Выбрать окно» и переключись в игру до конца отсчёта. Нажми горячую клавишу, чтобы запустить макрос. Нажми её ещё раз, чтобы остановить.
 
-© 2026 Qisit. [PolyForm Noncommercial 1.0.0](LICENSE.md): смотреть, собирать, менять
-и делиться можно бесплатно и только не для заработка. Продавать AutoQ или его код,
-встраивать в платные продукты и сервисы нельзя без отдельного разрешения автора.
-Qt и шрифты — под своими лицензиями, см. [THIRD-PARTY.md](THIRD-PARTY.md).
+Чтобы использовать эту настройку снова, нажми **«Сохранить»** в карточке «Профиль».
 
----
+## Что ещё можно настроить
 
-**English.** AutoQ is a game autoclicker that clicks only inside the game window you pick.
-Windows, Linux and macOS, Russian and English UI. Get it from
-[Releases](https://github.com/QIISIT/Autoq/releases/latest). Free for non-commercial use
-under PolyForm Noncommercial 1.0.0.
+- **Действия.** Нажимай клавиши вместе, удерживай кнопку или собери последовательность с паузами. В режиме «По шагам» нажатие и отпускание задаются отдельно.
+- **Группы.** Зажми <kbd>Ctrl</kbd>, выдели карточки и нажми «Сделать группой». Укажи число повторов и паузу между ними.
+- **Профили.** Переключай наборы действий горячей клавишей прямо в игре. Профиль можно экспортировать в файл и передать другу.
+- **Оверлей КПС.** Следи за числом кликов в секунду, счётчиком нажатий и графиком поверх игры.
+- **Оформление.** Выбери «Студию», «Стекло» или «Терминал». Карточки можно переставлять отдельно для каждой игры.
+
+## FAQ
+
+<details>
+<summary><strong>Как сделать, чтобы автокликер срабатывал только в одной игре?</strong></summary>
+
+Включи привязку в карточке «Окно игры» и выбери нужное окно. Пока оно не выбрано, кликов не будет. После перезапуска игры выбери окно заново.
+
+</details>
+
+<details>
+<summary><strong>Как запускать макрос только при удержании клавиши?</strong></summary>
+
+В карточке «Запуск» выбери «Пока держу». Нажми и удерживай назначенную клавишу, чтобы запустить макрос. Отпусти её, чтобы остановить.
+
+</details>
+
+<details>
+<summary><strong>Можно ли пользоваться AutoQ без установки?</strong></summary>
+
+На Windows распакуй архив с пометкой Portable. Настройки и профили хранятся в папке `AutoQ-data` рядом с `AutoQ.exe`.
+
+</details>
+
+<details>
+<summary><strong>Работает ли AutoQ под Wayland?</strong></summary>
+
+Да, если игра запущена через XWayland. В этом режиме работают и клики, и глобальная клавиша запуска.
+
+</details>
+
+## Разработка и лицензия
+
+AutoQ написан на C++ и Qt 6. [Сборка и тесты](docs/DEVELOPMENT.md) · [Сообщить о проблеме](https://github.com/QIISIT/Autoq/issues)
+
+© 2026 Qisit. [PolyForm Noncommercial 1.0.0](LICENSE.md) разрешает бесплатное некоммерческое использование, изменение и распространение. Для коммерческого использования нужно отдельное разрешение автора. [Лицензии Qt и шрифтов](THIRD-PARTY.md).
